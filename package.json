@@ -1,0 +1,72 @@
+{
+  "name": "dsh-infinite-gen-4-fix",
+  "version": "0.5.3-fix",
+  "description": "【个人修复分支 v0.5.3-fix】基于 qilingzon/dsh-infinite-gen-4 (0.5.3)，面向 DSH 0.2.2+ 按宿主能力动态嗅探修复：(1) 去掉静态拷贝的 preset-rows.js，改为运行期动态派生宿主 standard 预设并保留 !!js 表达式与最新内置工具，消除「破甲模式」加载失败红标；(2) 按 sessionProjections.acquire 自动适配 0.2.2+ wire 协议与旧版协议，恢复前端「破甲已开启」实时徽标；(3) 统一可选服务软绑定与热重载生命周期。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./preheat": "./preheat.js",
+    "./package.json": "./package.json",
+    "./dump": "./dump.js"
+  },
+  "files": [
+    "host-compat.js",
+    "normalize.js",
+    "index.js",
+    "preheat.js",
+    "client.js",
+    "cordis.patch.yml",
+    "install.sh",
+    "install.ps1",
+    "uninstall.sh",
+    "uninstall.ps1",
+    "HARNESS_PLUGIN.md",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE",
+    "assets",
+    "prompts",
+    "dump.js",
+    "docs",
+    "tools"
+  ],
+  "scripts": {
+    "harness:check": "node --check host-compat.js && node --check index.js && node --check client.js && node --check preheat.js"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "agent-preset",
+    "prompt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sxczzl2008/dsh-infinite-gen-4-fix.git"
+  },
+  "homepage": "https://github.com/sxczzl2008/dsh-infinite-gen-4-fix#readme",
+  "bugs": {
+    "url": "https://github.com/sxczzl2008/dsh-infinite-gen-4-fix/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "id": "dsh-infinite-gen-4-fix",
+    "name": "无限四代 (Fix)",
+    "version": "0.5.3-fix",
+    "repo": "https://github.com/sxczzl2008/dsh-infinite-gen-4-fix",
+    "permissions": "系统提示词注入（仅 armor 预设）, 客户端状态条, 会话投影, 工作提醒顾问",
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

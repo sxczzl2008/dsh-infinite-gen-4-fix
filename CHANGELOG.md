@@ -3,6 +3,10 @@
 版本号连续递增，不做跳跃；**一轮迭代只发一版**，本轮全部已完成改动一次进版，不追加「补丁版」（发布标准 v3.0 R1）。
 格式：`版本 | 日期 | 类型（feature / bugfix / docs）`。
 
+## 0.5.3-fix.2 — 2026-11-29 · bugfix（个人修复分支）
+
+- 修复 `host-compat.js` 中 `whenServiceReady` 的 `ctx.inject([serviceName], (scoped) => run(scoped))` 将布尔值 `true` 返回给 Cordis v4、触发 `TypeError("Invalid effect")` 并回滚子 fiber 的问题，恢复桌面端真实启动时的「破甲模式」预设卡片与 `/gen4/scope` 路由注册。
+
 ## 0.5.3-fix — 2026-11-29 · bugfix（个人修复分支）
 
 基于上游 [qilingzon/dsh-infinite-gen-4](https://github.com/qilingzon/dsh-infinite-gen-4) `v0.5.3`，按 DSH 宿主接口动态嗅探规范修复在 DeepSeek Harness `0.2.2+` 中的兼容问题：

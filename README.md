@@ -13,7 +13,7 @@
 > DeepSeek Harness 插件：把「破甲模式」注册成一个**可选的 agent preset**。
 > 只有你显式选中它的会话才会注入交付引擎提示词；其他会话、其他模式**零注入**。
 
-[![version](https://img.shields.io/badge/version-0.5.3--fix-2f6feb)](https://github.com/sxczzl2008/dsh-infinite-gen-4-fix)
+[![version](https://img.shields.io/badge/version-0.5.3--fix.2-2f6feb)](https://github.com/sxczzl2008/dsh-infinite-gen-4-fix)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555)]
 

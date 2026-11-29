@@ -39,7 +39,7 @@ const isPluginSource = (src) =>
   Boolean(src && (src.kind === PLUGIN_SOURCE_KIND || src.kind === "plugin:dsh-infinite-gen-4"));
 
 // 修订号：用于 gen5_verify 自检识别生效副本。
-const IMPLEMENTATION_REVISION = "20261129-gen4-fix-1";
+const IMPLEMENTATION_REVISION = "20261129-gen4-fix-2";
 const PROMPT_SET_HASH = createHash("sha256").update(PROMPT_TEXT).digest("hex");
 // GEN5_NORMALIZE: 前置归一化通道开关（A/B 对照时用 0）；GEN5_NORMALIZE_DRYRUN=1 只记录不改写。
 const NORMALIZE_ON = process.env.GEN5_NORMALIZE !== "0";

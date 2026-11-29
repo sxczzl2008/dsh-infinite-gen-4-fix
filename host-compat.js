@@ -33,7 +33,10 @@ export function whenServiceReady(ctx, serviceName, onReady) {
   if (run(ctx)) return;
   if (typeof ctx?.inject === "function") {
     try {
-      ctx.inject([serviceName], (scoped) => run(scoped));
+      // Cordis v4 要求 inject/apply 回调仅返回 undefined、清理函数或异步句柄，返回布尔值会触发 Invalid effect 并回滚子 fiber。
+      ctx.inject([serviceName], (scoped) => {
+        run(scoped);
+      });
     } catch {}
   }
 }

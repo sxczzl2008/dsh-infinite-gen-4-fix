@@ -1,6 +1,6 @@
 # dsh-infinite-gen-4-fix 状态底账
 
-- **当前版本**：`0.5.3-fix`（基于上游 `qilingzon/dsh-infinite-gen-4` `v0.5.3`）
+- **当前版本**：`0.5.3-fix.2`（基于上游 `qilingzon/dsh-infinite-gen-4` `v0.5.3`）
 - **本地权威仓库**：`E:\DSH\dsh-infinite-gen-4-fix`
 - **GitHub 仓库**：`https://github.com/sxczzl2008/dsh-infinite-gen-4-fix`
 - **桌面端挂载位置**：`E:\DSH\home\profiles\desktop\node_modules\dsh-infinite-gen-4-fix`（在 `E:\DSH\home\profiles\desktop\package.json` 中以 `file:E:/DSH/dsh-infinite-gen-4-fix` 挂载）
